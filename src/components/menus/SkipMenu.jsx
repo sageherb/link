@@ -1,7 +1,7 @@
 import styled from "styled-components";
 import { useDispatch } from "react-redux";
 
-import { ReactComponent as SkipArrow } from "../../assets/icon/SkipArrow.svg";
+import SkipArrow from "../../assets/icon/SkipArrow.svg?react";
 import { setMode } from "../../redux/screenModeSlice";
 
 export default function SkipMenu() {

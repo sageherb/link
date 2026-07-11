@@ -2,8 +2,8 @@ import React from "react";
 import styled from "styled-components";
 import PropTypes from "prop-types";
 
-import { ReactComponent as OffEqualizer } from "../../assets/icon/offEqualizer.svg";
-import { ReactComponent as OnEqualizer } from "../../assets/icon/onEqualizer.svg";
+import OffEqualizer from "../../assets/icon/offEqualizer.svg?react";
+import OnEqualizer from "../../assets/icon/onEqualizer.svg?react";
 
 export default function SoundEffectMusicButton({
   isSoundEffectOn,

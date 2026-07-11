@@ -2,8 +2,8 @@ import { useEffect, useRef } from "react";
 import styled from "styled-components";
 import PropTypes from "prop-types";
 
-import { ReactComponent as Sound } from "../../assets/icon/Sound.svg";
-import { ReactComponent as SoundOff } from "../../assets/icon/SoundOff.svg";
+import Sound from "../../assets/icon/Sound.svg?react";
+import SoundOff from "../../assets/icon/SoundOff.svg?react";
 import stageBGM from "../../assets/music/stageBGM.mp3";
 
 export default function BgmSoundButton({

@@ -1,8 +1,8 @@
 import styled, { css } from "styled-components";
 import React, { useState } from "react";
 
-import { ReactComponent as Reload } from "../../assets/icon/Reload.svg";
-import { ReactComponent as StageSelection } from "../../assets/icon/StageSelection.svg";
+import Reload from "../../assets/icon/Reload.svg?react";
+import StageSelection from "../../assets/icon/StageSelection.svg?react";
 import Modal from "../modals/Modal";
 
 export default function GameMenu() {
