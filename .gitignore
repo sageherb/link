@@ -26,3 +26,5 @@ yarn-error.log*
 ./claude
 .omc
 docs/
+.gstack/
+.playwright*
